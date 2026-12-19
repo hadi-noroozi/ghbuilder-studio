@@ -10,13 +10,13 @@
   "url": "",
   "html": "",
   "outputFormat": "apk",
-  "buildVariant": "release",
+  "buildVariant": "debug",
   "permissions": {
     "internet": true,
     "camera": false,
     "microphone": false,
     "location": false,
-    "storage": true,
+    "storage": false,
     "notifications": false
   },
   "themeColor": "#ffffff",
@@ -42,7 +42,7 @@
   "iconPadding": 0,
   "iconShape": "squircle",
   "isDraft": false,
-  "updatedAt": "2026-12-19T09:40:48.652Z",
+  "updatedAt": "2026-12-19T09:56:02.494Z",
   "repo": "",
   "branch": "",
   "folder": "",
@@ -65,6 +65,6 @@
   "keyAlias": "",
   "hasSavedKey": true,
   "lastSyncedCommitSha": "",
-  "lastBuildId": "d878b227-898f-4983-a5f7-a7e9a0ca1654",
-  "runLabel": "com.ghbuilder.pos_print-v1-d878b2"
+  "lastBuildId": "81bfec5f-19d0-42b8-8077-4c990545934a",
+  "runLabel": "com.ghbuilder.pos_print-v1-81bfec"
 }
